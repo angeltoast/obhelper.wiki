@@ -44,13 +44,13 @@ Menus require a unique identification number. It can be any combination of numer
 
 *Deleting an object*
 ------------------
-If you choose to 'Delete' an object, a confirmation will be offered. If the selected object is a menu, you will also be offered the choice of deleting the contents as well, or just the enclosing menu.
+If you choose to delete an object, a confirmation will be offered. If the selected object is a menu, you will also be offered the choice of deleting the contents as well, or just the enclosing menu.
 
 *Moving*
 ------
 'Move Up' or 'Move Down' will move the selected element up or down one line of the displayed list.
 
-If an item at the top of a sub-menu is moved up, it will move up out of the menu; similarly if an item at the bottom of a sub-menu is moved down, it will move down out of the menu. They cannot, however, be moved out of the main Openbox menu.
+If an item at the top of a sub-menu is moved up, it will move out of the menu; similarly if an item at the bottom of a sub-menu is moved down, it will move out of the menu. They cannot, however, be moved out of the main Openbox menu.
 
 If a sub-menu is moved up or down, its contents move with it.
 A menu cannot be moved into another menu, but a new menu can be created
