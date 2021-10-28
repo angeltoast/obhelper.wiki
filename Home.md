@@ -27,9 +27,9 @@ At startup, OBhelper has a row of buttons across the bottom, and a listbox showi
 All your changes in a session are kept in a temporary file - your menu.xml file is not affected at all until you click the Save button. If you leave the session without saving, your changes will be discarded. So, if you delete something in the session and then regret it, all is not lost - just exit without saving.
 
 There are three kinds of entry in the Openbox static menu:
-   Menus
-   Actions (also known as 'Items')
-   Separators
+   * Menus
+   * Actions (also known as 'Items')
+   * Separators
 
 *Menus*
 -----
